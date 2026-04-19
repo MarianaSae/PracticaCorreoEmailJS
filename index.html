@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vidrios y Cristales Don Juan</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <form id="contact-form">
+            <h2>Solicitud de Vidrios y Cristales</h2>
+            <p>Envia una cotizacion rapida a nuestro equipo</p>
+
+            <input type="text" id="user_name" name="name" placeholder="Tu nombre" required>
+            <input type="email" id="user_email" name="email" placeholder="Tu Correo" required>
+
+            <select id="glass_type" name="glass_type">
+                <option value="Templado">Vidrio Templado</option>
+                <option value="Laminado">Vidrio Laminado</option>
+                <option value="Decorativo">Espejo Decorativo</option>
+                <option value="Termico">Vidrio Doble acristalamiento (Termico)</option>
+            </select>
+            
+            <textarea id="message" name="message" placeholder="Detalles del pedido (medidas, espesor,...)" required></textarea>
+
+            <button type="submit" id="button">Enviar Cotizacion</button>
+
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
